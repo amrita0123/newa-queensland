@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-stone: #F7F6F2;
+    --bg-surface: #FFFFFF;
+    --bg-charcoal: #16181D;
+    --border-hairline: #E4E1D8;
+    --accent-crimson: #9B1C1C;
+    --accent-crimson-hover: #7F1D1D;
+    --accent-brass: #B47B2B;
+    --text-primary: #16181D;
+    --text-muted: #52555E;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural dot grid for editorial texture */
+.bg-architectural-grid {
+  background-image: radial-gradient(rgba(22, 24, 29, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-charcoal-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
